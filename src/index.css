@@ -1,0 +1,18 @@
+@import url("https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap");
+@import "tailwindcss";
+@plugin "daisyui";
+
+ul a.active {
+  color: #23be0a;
+  border: 1px solid #23be0a;
+  padding: 5px 20px;
+  border-radius: 12px;
+}
+.banner{
+  font-family: "Playfair Display", serif;
+}
+
+.border-dashed{
+  border: 1px dashed gray;
+  width: 95%;
+}
